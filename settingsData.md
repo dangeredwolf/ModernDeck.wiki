@@ -313,4 +313,8 @@ Custom function to enable custom preference enable/disable procedures.
 
 This passes 1 argument to the function, the currently selected option.
 
-`action.`
+# Related functions
+
+## `function parseActions(action actions, [variousTypes] selectedOption)`
+
+Tells the action parser to process actions `actions`, also passing along selectedOption in case it comes across a `func` action.
