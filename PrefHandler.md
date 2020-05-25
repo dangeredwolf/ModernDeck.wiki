@@ -1,4 +1,4 @@
-# Preference Management
+# Preference Management in `PrefHandler.js`
 
 ModernDeck includes functions to help deal with the storage of simple key/value preferences.
 
