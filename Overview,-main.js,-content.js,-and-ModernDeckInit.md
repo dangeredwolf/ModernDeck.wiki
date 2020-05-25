@@ -37,3 +37,24 @@ MTD is short for ModernTweetDeck and is leftover from the transition from TDE (T
 ## Low level initialization
 
 The first thing that `ModernDeckInit.js` looks for is an element called MTDURLExchange. When `moderndeck.js` is initialized, it doesn't know where to look for resources such as CSS, images, etc. This is a side effect of `moderndeck.js` being separate from the content script in the extension. So `content.js` or `main.js` create a new element and set the `type` property of it to the necessary URL. `moderndeck.js`, or rather `ModernDeckInit.js` within `moderndeck.js`, finds it and stores the URL to use. Subsequent scripts don't access MTDURLExchange, they access `mtdBaseUrl`, a global variable.
+
+### `coreInit`
+
+`coreInit` performs low-level preparation for `ModernDeckInit.js`. It uses [moduleRaid](https://github.com/pixeldesu/moduleRaid) to extract jQuery from the TweetDeck webpack, because they removed the global references to $ and jQuery
+
+`coreInit` also:
+* Starts libraries like `twemoji` and `jquery visible`
+* Initializes `FunctionPatcher.js` and `LanguageFunctionPatcher.js`
+* Initializes `KeyboardShortcutHandler.js`
+* Initializes `UILoginController.js`
+
+### `mtdInit`
+`mtdInit` is the next chain in the initialization process.
+
+`mtdInit` starts:
+* The loading spinner (only for the extension as of ModernDeck 8.0)
+* Replaces the login page with the ModernDeck one
+* Patches the number formatting
+* Patches mustache UI texts
+* For the login screen, updates the "Good morning/afternoon/evening" text as time goes on
+* The `hookComposer` function which helps handle things like the GIF picker, emoji picker
