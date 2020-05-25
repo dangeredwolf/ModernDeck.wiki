@@ -34,6 +34,6 @@ ModernDeck has a pretty straightforward directory structure.
 
 MTD is short for ModernTweetDeck and is leftover from the transition from TDE (TweetDeckEnhancer) to ModernDeck. This abbreviation is still used in the ModernDeck code to be the abbreviation for ModernDeck. This includes some function names, settings keys, and prior to ModernDeck 8, even file names.
 
-### Low level initialization
+## Low level initialization
 
 The first thing that `ModernDeckInit.js` looks for is an element called MTDURLExchange. When `moderndeck.js` is initialized, it doesn't know where to look for resources such as CSS, images, etc. This is a side effect of `moderndeck.js` being separate from the content script in the extension. So `content.js` or `main.js` create a new element and set the `type` property of it to the necessary URL. `moderndeck.js`, or rather `ModernDeckInit.js` within `moderndeck.js`, finds it and stores the URL to use. Subsequent scripts don't access MTDURLExchange, they access `mtdBaseUrl`, a global variable.
