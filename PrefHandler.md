@@ -6,7 +6,7 @@ It abstracts platform differences this way and provides a simple interface.
 
 For example, while the browser extensions rely on `localStorage`, the Electron app relies on an `electron-store` called `"mtdsettings"`.
 
-## `function getPref(String key)`
+## `function getPref(String key, [variousTypes] default)`
 
 Returns the saved preference with the specified key. If the preference has not been set before, it will return `undefined`.
 
