@@ -1,6 +1,6 @@
 # settingsData in DataSettings.js
 
-Starting in ModernDeck 7.0, we implement an all-new settings management system that dynamically builds the preference page, which makes it easily extensible and retoolable.
+Starting in ModernDeck 7.0, we implement a settings management system that dynamically builds the settings page, which makes it easily easy to quickly add new UI and functionality to the settings menu.
 
 ## Root/Tabs
 
