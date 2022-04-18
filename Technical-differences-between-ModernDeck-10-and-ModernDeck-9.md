@@ -1,5 +1,3 @@
-# This is currently being written, and some details may be subject to change as it evolves before Beta 1
-
 # ModernDeck 10 
 
 With this release, we are finally hitting lucky number 10. With this milestone you might expect there to be a massive influx of changes. And there are, but a lot of them are going to be invisible to the user. This wiki article is going to cover some of the major ones.
@@ -46,6 +44,10 @@ UISettings was rewritten to take advantage of TypeScript features and to make it
 
 A lot of the mustache injector stuff has been abstracted away with new `patchMustache` and `replaceMustache` functions. They also warn if a patch was unsuccessful (i.e. text to find in replace function not found, mustache doesn't exist). These improved functions also allowed us to clean mustache patches from mustaches that no longer exist.
 
+## `src/buildID` is now `src/BuildProps.json` and has more info
+
+The new BuildProps object contains version, build ID, and compile start time.
+
 ## A lot of minor changes
 
-There are too many under-the-hood changes in ModernDeck 10 to list them all. But these changes altogether will make the full release of ModernDeck 10.0 more stable, maintainable, and open to outside contributions.
+There are too many small under-the-hood changes in ModernDeck 10 to list them all. But these changes altogether will make the full release of ModernDeck 10.0 more stable, maintainable, and open to outside contributions.
