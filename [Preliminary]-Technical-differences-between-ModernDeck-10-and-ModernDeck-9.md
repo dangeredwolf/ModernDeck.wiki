@@ -28,7 +28,7 @@ ModernDeck Boot divides the list of boot functions into multiple stages, `Core`,
 
 For a while we used Travis CI for continuous integration, but now GitHub Actions is the only one we will use going forward. 
 
-Also, Electron artifacts for all the desktop platforms are published from every single GitHub Action build. Test builds of ModernDeck for all platforms can be made with zero effort now. Auto updating does not work in these test builds. The vast majority of end-users should stick to official Beta builds as they are much better tested.
+Also, Electron artifacts for all the desktop platforms are published from every GitHub Action build. Test builds of ModernDeck for all platforms can be made with zero effort now. Auto updating does not work in these test builds. The vast majority of end-users should stick to official Beta builds as they are much better tested.
 
 ## `common/resources` is now `common/assets`
 
