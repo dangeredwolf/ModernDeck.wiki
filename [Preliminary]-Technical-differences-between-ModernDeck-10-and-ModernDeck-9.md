@@ -36,7 +36,7 @@ Also, Electron artifacts for all the desktop platforms are published from every 
 
 ## Replaced `MTDURLExchange` with `moderndeck-base-url`
 
-The MTDURLExchange handshake has remained completely unchanged since 2015. Its replacement is largely similar but instead of getting `type` from a `<div> tag (which is weird and nonstandard) it instead uses a `<meta>` tag whose content is the base URL. Just a minor thing to make ModernDeck more standards-oriented.
+The MTDURLExchange handshake has remained completely unchanged since 2015. Its replacement is largely similar but instead of getting `type` from a `<div>` tag (which is weird and nonstandard) it instead uses a `<meta>` tag whose content is the base URL. Just a minor thing to make ModernDeck more standards-oriented.
 
 ## UISettings rewrite
 
