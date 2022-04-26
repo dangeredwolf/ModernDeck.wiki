@@ -1,10 +1,10 @@
 # ModernDeck 10 
 
-With this release, we are finally hitting lucky number 10. With this milestone you might expect there to be a massive influx of changes. And there are, but a lot of them are going to be invisible to the user. This wiki article is going to cover some of the major ones.
+With this release, we are finally hitting lucky number 10. With this milestone, you might expect there to be a massive influx of changes. And there are, but a lot of them are going to be invisible to the user. This wiki article is going to cover some of the major ones.
 
 ## Major TypeScript rewrite
 
-TypeScript is now the language of choice for ModernDeck, and most JavaScript code has already been either converted to take advantage of TypeScript's features or have been rewritten from the ground up. Some of the more major component rewrites are covered elsewhere on this page. But virtually every corner of ModernDeck has been touched by this change. These changes will help make ModernDeck both easier to maintain and easier for others to contribute to.
+TypeScript is now the language of choice for ModernDeck, and most JavaScript code has already been either converted to take advantage of TypeScript's features or has been rewritten from the ground up. Some of the more major component rewrites are covered elsewhere on this page. But virtually every corner of ModernDeck has been touched by this change. These changes will help make ModernDeck both easier to maintain and easier for others to contribute to.
 
 ## Webpack replacing Rollup
 
@@ -24,13 +24,13 @@ ModernDeck Boot divides the list of boot functions into multiple stages, `Core`,
 
 ## GitHub Actions integration
 
-For a while we used Travis CI for continuous integration, but now GitHub Actions is the only one we will use going forward. 
+For a while, we used Travis CI for continuous integration, but now GitHub Actions is the only one we will use going forward. 
 
-Also, Electron artifacts for all the desktop platforms are published from every GitHub Action build. Test builds of ModernDeck for all platforms can be made with zero effort now. Auto updating does not work in these test builds. The vast majority of end-users should stick to official Beta builds as they are much better tested.
+Also, Electron artifacts for all the desktop platforms are published from every GitHub Action build. Test builds of ModernDeck for all platforms can be made with zero effort now. Auto-updating does not work in these test builds. The vast majority of end-users should stick to official Beta builds as they are much better tested.
 
 ## `common/resources` is now `common/assets`
 
-[For over 7.5 years](https://github.com/dangeredwolf/ModernDeck/tree/42bfddff2d0739df1a867b068c56531ce4e5d396/chrome/resources), assets were stored in a folder called `resources` / `sources`. It was renamed `sources` for a while because of Safari weirdness. And now that we might support iOS, and it has the same stupid weirdness all those years ago, I figure it's time for a better, more permanent name. Assets was an obvious contender for a replacement, and so ModernDeck assets will now go there.
+[For over 7.5 years](https://github.com/dangeredwolf/ModernDeck/tree/42bfddff2d0739df1a867b068c56531ce4e5d396/chrome/resources), assets were stored in a folder called `resources` / `sources`. It was renamed `sources` for a while because of Safari's weirdness. And now that we might support iOS, and it has the same stupid weirdness all those years ago, I figure it's time for a better, more permanent name. Asset was an obvious contender for a replacement, and so ModernDeck assets will now go there.
 
 ## Replaced `MTDURLExchange` with `moderndeck-base-url`
 
@@ -38,7 +38,7 @@ The MTDURLExchange handshake has remained completely unchanged since 2015. Its r
 
 ## UISettings rewrite
 
-UISettings was rewritten to take advantage of TypeScript features and to make it more modular and easier to maintain. It relies more heavily on TypeScript enums to ensure consistency. Settings components are instantiated and are given a container for itself to write and maintain. Settings enums work in a similar way but get the whole screen to play with.
+UISettings was rewritten to take advantage of TypeScript features and to make it more modular and easier to maintain. It relies more heavily on TypeScript enums to ensure consistency. Settings components are instantiated and are given a container for themselves to write and maintain. Settings enums work in a similar way but get the whole screen to play with.
 
 ## Mustache injector rewrite
 
@@ -46,8 +46,9 @@ A lot of the mustache injector stuff has been abstracted away with new `patchMus
 
 ## `src/buildID` is now `src/BuildProps.json` and has more info
 
-The new BuildProps object contains version, build ID, and compile start time.
+The new BuildProps object contains the version, build ID, and compile start time.
 
 ## A lot of minor changes
 
 There are too many small under-the-hood changes in ModernDeck 10 to list them all. But these changes altogether will make the full release of ModernDeck 10.0 more stable, maintainable, and open to outside contributions.
+
