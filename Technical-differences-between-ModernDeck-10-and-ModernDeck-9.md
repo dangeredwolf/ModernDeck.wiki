@@ -32,6 +32,10 @@ Also, Electron artifacts for all the desktop platforms are published from every 
 
 [For over 7.5 years](https://github.com/dangeredwolf/ModernDeck/tree/42bfddff2d0739df1a867b068c56531ce4e5d396/chrome/resources), assets were stored in a folder called `resources` / `sources`. It was renamed `sources` for a while because of Safari's weirdness. And now that we might support iOS, and it has the same stupid weirdness all those years ago, I figure it's time for a better, more permanent name. Asset was an obvious contender for a replacement, and so ModernDeck assets will now go there.
 
+## `main.js` broken up into TypeScript modules built in Webpack
+
+`main.js` is facing the same problems we have with `moderndeck.js` (formerly `MTDinject.js`) in that it is becoming too complicated to maintain in a single script. Also, I wanted to convert it to TypeScript to give it the same benefits as the page inside. Currently, this file resides in `common/assets/js/moderndeck-electronhost.js`.
+
 ## Replaced `MTDURLExchange` with `moderndeck-base-url`
 
 The MTDURLExchange handshake has remained completely unchanged since 2015. Its replacement is largely similar but instead of getting `type` from a `<div>` tag (which is weird and nonstandard) it instead uses a `<meta>` tag whose content is the base URL. Just a minor thing to make ModernDeck more standards-oriented.
